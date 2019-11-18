@@ -11,8 +11,11 @@ Live Site
 ## Functionality & MVP
 
    - [ ] User authentication: sign up and log in
-   - [ ] User can create new trip plan, save place of interest to database and share the trip plan to others.
-   - [ ] Display the route and place of interest search result on the map.
+   - [ ] Users can create new trip plan by specifying the origin and destination place and save it to database.
+   - [ ] Display the route between the origin and destination place.
+   - [ ] Display the point of interest based on category chosen by user.
+   - [ ] Users can add the point of interest to their trip plan.
+   - [ ] Share saved trip plan to others.
    - [ ] Add comment on place of interest
 
 
