@@ -29,8 +29,8 @@ entities: {
           0: {
             id: "68b8bc8xbyr8742", 
             name: "SF - San Diego Trip"
-            origin: {lat: -1331.712, 2390.1631},
-            destination: {lat: -1321.712, 1390.1631},
+            origin: [-1331.712, 2390.1631},
+            destination: [-1321.712, 1390.1631],
             user: "bran"                          
           },
           1: {
