@@ -31,14 +31,16 @@ entities: {
             name: "SF - San Diego Trip"
             origin: [-1331.712, 2390.1631},
             destination: [-1321.712, 1390.1631],
-            user: "bran"                          
+            user: "bran",
+                          
           },
           1: {
             id: 2, 
             name: "SF - Tahoe Trip"
             origin: {lat: -1331.712, 2390.1631},
             destination: {lat: -1121.712, 1450.1631},
-            user: "jon"                          
+            user: "jon",
+            pois: []
           }
         user: {
             id: 2, 
