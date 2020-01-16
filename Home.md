@@ -2,28 +2,27 @@
 
 ### RoutePlan
 
-RoutePlan is a road trip planner that display the map, find attraction and ...
-[RoutePlan Live!](https://pure-stream-29700.herokuapp.com/#/)
+An online route planner maps out walking routes. Its main feature is to allow users to add waypoints along the route and save it as a trip plan to a database.
+[RoutePlan Live!](https://routeplan.herokuapp.com/#/)
 
 ## Background and Overview
-
+Imagine if you want to walk around to go somewhere and want to plan out to stops in some restaurants or even interested to check out some good places. RoutePlan will help you to find the points, collect some info to help give you more detail about the place. 
 
 ## Functionality & MVP
 
    - [ ] User authentication: sign up and log in
-   - [ ] Users can create new trip plan by specifying the origin and destination place and save it to database.
+   - [ ] Users can create a new trip plan by specifying the origin and destination place and save it to a database.
    - [ ] Display the route between the origin and destination place.
-   - [ ] Display the point of interest based on category chosen by user.
+   - [ ] Display the point of interest, based on the category chosen by a user.
    - [ ] Users can add the point of interest to their trip plan.
-   - [ ] Share saved trip plan to others.
-   - [ ] Add comment on place of interest
+   - [ ] Share saved trip plans to others.
+   - [ ] Add comments on places of interest
 
 
 #### Bonus Features
-   - [ ] Progressive Web Application to give a reliable, first offline and enganging user experience
+   - [ ] Progressive Web Application to give a reliable, first offline and engaging user experience
 
 
-## Technologies and Technical Challenges
 ## Group Members and Work Breakdown
 
 **Alfredo Sumosa**,
@@ -32,9 +31,9 @@ RoutePlan is a road trip planner that display the map, find attraction and ...
 **Renata Santoso**
 
 ### November 17 
-    - Build Node.js and React sekeleton ** Renata **
+    - Build Node.js and React skeleton ** Renata **
     - Research on how to utilize MapQuest API ** Tim, Lance, Alfredo **
-    - Design schema and set up database
+    - Design schema and set up the database
     - Design React Global State structure
     - Wrote proposal Wiki page and planned work for the week
     - Implement user authentication on database backend ** Renata **
@@ -42,7 +41,7 @@ RoutePlan is a road trip planner that display the map, find attraction and ...
 ### Day 1 - November 18
     - Create and styling landing page ** Tim **
     - Create and styling login and sign up functionality ** Alfredo **
-    - Create new trip plan, search place for origin and destination ** Renata, Lance **
+    - Create a new trip plan, search a place for origin and destination ** Renata, Lance **
 
 ## Day 2 - November 19
     - Create Trip plan feeds on Home Page ** Tim **
@@ -51,10 +50,10 @@ RoutePlan is a road trip planner that display the map, find attraction and ...
 
 ## Day 3 - November 20
     - Continue implementation from Day 2 ** All member **
-    - Showing the marker of place of interest on the map ** Renata **
+    - Showing the marker of a place of interest on the map ** Renata **
 
 ## Day 4 - November 21
-    - Add comment on place of interest ** Lance **
+    - Share the trip plan to social media ** Alfredo and Lance **
 
 ## Day 5 - November 22
     - Testing and debugging functionalities ** All member **
