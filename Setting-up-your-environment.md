@@ -1,6 +1,6 @@
 This is a simple list of instructions that should allow you to run the project correctly, however, there are a few things that you need to do on your end if you want to run this locally and connect it to your own MongoDB database.
 1. make sure that you have [node](https://github.com/nodejs/node#download) installed on your machine ([nvm](https://nodejs.org/en/download/package-manager#nvm) is highly recommended), for this project use node `v10.13.0`
-1. in the `/config` folder, add a new file called "keys_dev.js", replacing `mongoURI` with a **valid MongoDB URI string** and `secretOrKey` with a **secret** (random string used to sign and encrypt a jwt) and paste the following code:
+1. in the `/config` folder, add a new file called "keys_dev.js", paste the example code below and replace `<YOUR_MONGO_URI>` with a **valid MongoDB URI string** and `<YOUR_SECRET>` with a **secret** (the random string used to sign and encrypt a jwt):
     ```js
       module.exports = {
         mongoURI: <YOUR_MONGODB_URI>,
